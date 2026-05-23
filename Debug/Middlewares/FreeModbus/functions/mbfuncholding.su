@@ -1,0 +1,4 @@
+../Middlewares/FreeModbus/functions/mbfuncholding.c:77:1:eMBFuncWriteHoldingRegister	8	static
+../Middlewares/FreeModbus/functions/mbfuncholding.c:110:1:eMBFuncWriteMultipleHoldingRegister	8	static
+../Middlewares/FreeModbus/functions/mbfuncholding.c:170:1:eMBFuncReadHoldingRegister	16	static
+../Middlewares/FreeModbus/functions/mbfuncholding.c:235:1:eMBFuncReadWriteMultipleHoldingRegister	24	static

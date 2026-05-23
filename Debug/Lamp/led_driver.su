@@ -1,0 +1,4 @@
+../Lamp/led_driver.c:11:16:calculate_checksum	0	static
+../Lamp/led_driver.c:21:6:LED_SendAllChannels	24	static
+../Lamp/led_driver.c:52:6:LED_Init	0	static
+../Lamp/led_driver.c:57:6:LED_Process	8	static

@@ -1,0 +1,4 @@
+../Middlewares/FreeModbus/functions/mbfuncholding.c:77:1:eMBFuncWriteHoldingRegister	3
+../Middlewares/FreeModbus/functions/mbfuncholding.c:110:1:eMBFuncWriteMultipleHoldingRegister	5
+../Middlewares/FreeModbus/functions/mbfuncholding.c:170:1:eMBFuncReadHoldingRegister	4
+../Middlewares/FreeModbus/functions/mbfuncholding.c:235:1:eMBFuncReadWriteMultipleHoldingRegister	8

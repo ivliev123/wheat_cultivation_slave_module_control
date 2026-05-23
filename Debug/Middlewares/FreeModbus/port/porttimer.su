@@ -1,0 +1,4 @@
+../Middlewares/FreeModbus/port/porttimer.c:13:6:xMBPortTimersInit	0	static
+../Middlewares/FreeModbus/port/porttimer.c:20:13:vMBPortTimersEnable	8	static
+../Middlewares/FreeModbus/port/porttimer.c:26:13:vMBPortTimersDisable	8	static
+../Middlewares/FreeModbus/port/porttimer.c:31:6:HAL_TIM_PeriodElapsedCallback	8	static

@@ -1,0 +1,3 @@
+../Middlewares/FreeModbus/functions/mbfunccoils.c:69:1:eMBFuncReadCoils	5
+../Middlewares/FreeModbus/functions/mbfunccoils.c:149:1:eMBFuncWriteCoil	6
+../Middlewares/FreeModbus/functions/mbfunccoils.c:203:1:eMBFuncWriteMultipleCoils	6
